@@ -1,2 +1,39 @@
-Portafolio_Web/.early.coverage/python/coverage.json
-.gitignore
+# --- Entornos y editores ---
+.idea/
+.vscode/
+*.iml
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Archivos comprimidos ---
+*.rar
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# --- Variables de entorno y secretos ---
+.env
+.env.*
+!.env.example
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.early.coverage/
+
+# --- Bases de datos locales ---
+*.sqlite
+*.sqlite3
+*.db
+
+# --- Archivos de sistema ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
